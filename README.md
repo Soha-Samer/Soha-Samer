@@ -14,6 +14,6 @@ clear reports and insights that people can actually make decisions from.
   monetary value to build acquisition and retention cohorts, visualized in Power BI.
 - **E-Commerce Data Pipeline** — consolidated 100,000+ records from 9 sources with
   automated validation that flagged 1,247 data quality issues before reporting.
-- **HR Attrition Analysis** — .
+- **HR Attrition Analysis** — statistical testing, cost modeling, and an interactive dashboard.
 
 📫 Reach me: sohasamer75@gmail.com · [LinkedIn](https://linkedin.com/in/soha-samer-352504230)
